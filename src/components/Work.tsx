@@ -9,11 +9,11 @@ gsap.registerPlugin(useGSAP);
 const projects = [
   {
     num: "01",
-    name: "Apple Vision Pro Clone",
-    category: "Interactive Web Experience",
-    tools: "HTML5, CSS3, JavaScript, GSAP, Locomotive Scroll, Canvas",
-    image: "/images/apple-vision-pro.png",
-    link: "https://apple-vision-pro-ivory.vercel.app/",
+    name: "Personal Portfolio Website",
+    category: "3D Interactive Web Experience",
+    tools: "React 18, TypeScript, Three.js, React Three Fiber, Rapier 3D Physics, GSAP ScrollTrigger, Vite",
+    image: "/images/personal-portfolio.png",
+    link: "https://github.com/aradhyathate/Personal---Porfolio",
   },
   {
     num: "02",
@@ -46,6 +46,14 @@ const projects = [
     tools: "Java, Java Swing, 2D Graphics, Ghost AI, Collision Logic",
     image: "/images/pacman.png",
     link: "https://github.com/aradhyathate/Pac---Man",
+  },
+  {
+    num: "06",
+    name: "Apple Vision Pro Clone",
+    category: "Interactive Web Experience",
+    tools: "HTML5, CSS3, JavaScript, GSAP, Locomotive Scroll, Canvas",
+    image: "/images/apple-vision-pro.png",
+    link: "https://apple-vision-pro-ivory.vercel.app/",
   },
 ];
 

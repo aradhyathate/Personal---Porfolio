@@ -166,12 +166,12 @@ My mission is to engineer digital experiences that blend mathematical precision,
 
 ## 📂 Featured Projects Deep Dive
 
-### 1. Apple Vision Pro Clone
-* **Domain**: Interactive 3D Web Experience & Spatial Computing Showcase
-* **Tech Stack**: HTML5, CSS3, JavaScript, GSAP, Canvas, Locomotive Scroll
-* **Architecture**: Frame-by-frame canvas image scrubbing synchronized with scroll progress, delivering a cinematic product breakdown.
-* **Highlights**: 60 FPS smooth rendering, spatial lighting effects, responsive layout scaling.
-* **Links**: [Live Application ↗](https://apple-vision-pro-ivory.vercel.app/)
+### 1. Personal Portfolio Website
+* **Domain**: 3D Interactive Web Experience & Creative Developer Showcase
+* **Tech Stack**: React 18, TypeScript, Three.js, React Three Fiber, Rapier 3D Physics, GSAP ScrollTrigger, Vite
+* **Architecture**: Production-grade 3D WebGL interface featuring zero-gravity interactive physics spheres, cursor energy repulsion, kinetic marquee ribbons, horizontal project parallax showcase, and embedded document verification.
+* **Highlights**: 60 FPS WebGL rendering, custom dual-hemisphere texture mapping, fluid GSAP ScrollTrigger timelines, fully responsive layout.
+* **Links**: [GitHub Repository ↗](https://github.com/aradhyathate/Personal---Porfolio)
 
 ### 2. Bank Management System
 * **Domain**: Enterprise Desktop Banking Application
@@ -200,6 +200,13 @@ My mission is to engineer digital experiences that blend mathematical precision,
 * **Architecture**: Tile-based maze navigation featuring ghost state machines (Chase, Scatter, Frightened), pellet consumption logic, and score state management.
 * **Highlights**: Authentic arcade physics, custom sprite animations, smooth directional controls.
 * **Links**: [GitHub Repository ↗](https://github.com/aradhyathate/Pac---Man)
+
+### 6. Apple Vision Pro Clone
+* **Domain**: Interactive 3D Web Experience & Spatial Computing Showcase
+* **Tech Stack**: HTML5, CSS3, JavaScript, GSAP, Canvas, Locomotive Scroll
+* **Architecture**: Frame-by-frame canvas image scrubbing synchronized with scroll progress, delivering a cinematic product breakdown.
+* **Highlights**: 60 FPS smooth rendering, spatial lighting effects, responsive layout scaling.
+* **Links**: [Live Application ↗](https://apple-vision-pro-ivory.vercel.app/)
 
 ---
 
