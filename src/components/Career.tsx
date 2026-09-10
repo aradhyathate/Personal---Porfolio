@@ -1,3 +1,4 @@
+import { MdArrowOutward } from "react-icons/md";
 import "./styles/Career.css";
 
 const Career = () => {
@@ -15,43 +16,47 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Technical Head</h4>
+                <h5>Club ProbCoder</h5>
               </div>
-              <h3>20XX</h3>
+              <h3 className="career-year-now">2025 &ndash; PRESENT</h3>
+            </div>
+            <div className="career-desc-wrapper">
+              <p>
+                Selected as Core Team Member and Technical Head at ProbCoder Hub (2025 – Present). Instrumental in managing technical community operations, organizing hackathons &amp; coding events, and leading student-driven technology initiatives.
+              </p>
+              <a
+                href="/certificates/probcoder-technical-head.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="career-appointment-link"
+              >
+                View Appointment Letter <MdArrowOutward />
+              </a>
+            </div>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>BTech Computer Science (AI)</h4>
+                <h5>GH Raisoni College Of Engg &amp; Mgmt Pune</h5>
+              </div>
+              <h3>2028</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Current CGPA: 8.40. Specializing in Artificial Intelligence, Front-End engineering, and Java development. Finalist in CodeVista 5.0 and active competitive programmer.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>20XX</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Developer &amp; Cloud Achiever</h4>
+                <h5>Google Cloud &amp; Community</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Google Cloud Arcade Legend Tier (2×) &amp; Trooper Tier (1×). Statewide Top 10 Chatbot Finalist, 2nd Place Hackathon Winner, and Internshala Student Partner.
             </p>
           </div>
         </div>

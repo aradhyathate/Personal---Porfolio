@@ -46,6 +46,44 @@
   font-weight: 300;
   margin: 0;
 }
+.career-desc-wrapper {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.career-desc-wrapper p {
+  width: 100% !important;
+}
+.career-appointment-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--accentColor);
+  background: rgba(194, 164, 255, 0.08);
+  border: 1px solid rgba(194, 164, 255, 0.28);
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  user-select: none;
+}
+.career-appointment-link:hover {
+  background: rgba(194, 164, 255, 0.2);
+  border-color: var(--accentColor);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(194, 164, 255, 0.35);
+  transform: translateY(-2px);
+}
+.career-year-now {
+  font-size: 32px !important;
+  line-height: 40px !important;
+  white-space: nowrap;
+}
 .career-info-in {
   display: flex;
   width: 40%;
@@ -154,8 +192,12 @@
     gap: 20px;
   }
 
-  .career-info-box p {
+  .career-info-box p,
+  .career-desc-wrapper {
     width: 45%;
+  }
+  .career-year-now {
+    font-size: 26px !important;
   }
 }
 @media only screen and (max-width: 1025px) {
@@ -173,7 +215,8 @@
     margin-bottom: 70px;
   }
   .career-info-in,
-  .career-info-box p {
+  .career-info-box p,
+  .career-desc-wrapper {
     width: 100%;
     padding-left: 10%;
     box-sizing: border-box;
@@ -201,8 +244,13 @@
   .career-info h3 {
     font-size: 33px;
   }
+  .career-year-now {
+    font-size: 22px !important;
+    line-height: 28px !important;
+  }
   .career-info-in,
-  .career-info-box p {
+  .career-info-box p,
+  .career-desc-wrapper {
     padding-left: 5%;
   }
   .career-section {

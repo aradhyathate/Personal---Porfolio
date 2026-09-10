@@ -10,6 +10,7 @@ import {
   CylinderCollider,
   RapierRigidBody,
 } from "@react-three/rapier";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
@@ -21,6 +22,23 @@ const imageUrls = [
   "/images/mysql.webp",
   "/images/typescript.webp",
   "/images/javascript.webp",
+  "/images/html.webp",
+  "/images/css.webp",
+  "/images/java.webp",
+  "/images/sqlite.webp",
+  "/images/javaswing.webp",
+  "/images/bootstrap.webp",
+  "/images/tailwind.webp",
+  "/images/github.webp",
+  "/images/canva.webp",
+  "/images/figma.webp",
+  "/images/chatgpt.webp",
+  "/images/gemini.webp",
+  "/images/claude.webp",
+  "/images/antigravity.webp",
+  "/images/msoffice.webp",
+  "/images/stitch.webp",
+  "/images/vscode.webp",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
@@ -128,6 +146,7 @@ const TechStack = () => {
   const [isActive, setIsActive] = useState(false);
 
   useEffect(() => {
+    ScrollTrigger.refresh();
     const handleScroll = () => {
       const scrollY = window.scrollY || document.documentElement.scrollTop;
       const threshold = document

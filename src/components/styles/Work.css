@@ -92,6 +92,11 @@
 }
 .work-image-in {
   position: relative;
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 .work-link {
   position: absolute;
@@ -109,6 +114,7 @@
     inset 0px 0px 10px 0px #393939;
   transition: 0.3s;
   opacity: 0;
+  z-index: 2;
 }
 .work-image a:hover {
   color: inherit;
@@ -126,8 +132,13 @@
   object-fit: cover;
 }
 .work-image img {
+  width: 100%;
   max-width: 100%;
   max-height: 350px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
 }
 @media only screen and (max-height: 900px) {
   .work-image img {

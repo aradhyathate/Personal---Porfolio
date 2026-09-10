@@ -36,31 +36,65 @@ export function setCharTimeline(
       invalidateOnRefresh: true,
     },
   });
-  let screenLight: any, monitor: any;
+  let screenLight: any = null,
+    monitor: any = null;
   character?.children.forEach((object: any) => {
-    if (object.name === "Plane004") {
-      object.children.forEach((child: any) => {
-        child.material.transparent = true;
-        child.material.opacity = 0;
-        if (child.material.name === "Material.027") {
-          monitor = child;
-          child.material.color.set("#FFFFFF");
+    if (object.name === "Plane004" || object.name === "Plane.004") {
+      if (object.material) {
+        monitor = object;
+        if (Array.isArray(object.material)) {
+          object.material.forEach((mat: any) => {
+            mat.transparent = true;
+            mat.opacity = 0;
+            if (mat.name === "Material.018" || mat.name === "Material.027") {
+              mat.color.set("#FFFFFF");
+            }
+          });
+        } else {
+          object.material.transparent = true;
+          object.material.opacity = 0;
+          if (
+            object.material.name === "Material.018" ||
+            object.material.name === "Material.027"
+          ) {
+            object.material.color.set("#FFFFFF");
+          }
         }
-      });
+      }
+      if (object.children && object.children.length > 0) {
+        object.children.forEach((child: any) => {
+          if (child.material) {
+            child.material.transparent = true;
+            child.material.opacity = 0;
+            if (
+              child.material.name === "Material.027" ||
+              child.material.name === "Material.018"
+            ) {
+              monitor = child;
+              child.material.color.set("#FFFFFF");
+            }
+          }
+        });
+      }
     }
     if (object.name === "screenlight") {
-      object.material.transparent = true;
-      object.material.opacity = 0;
-      object.material.emissive.set("#C8BFFF");
-      gsap.timeline({ repeat: -1, repeatRefresh: true }).to(object.material, {
-        emissiveIntensity: () => intensity * 8,
-        duration: () => Math.random() * 0.6,
-        delay: () => Math.random() * 0.1,
-      });
+      if (object.material) {
+        object.material.transparent = true;
+        object.material.opacity = 0;
+        object.material.emissive.set("#C8BFFF");
+        gsap.timeline({ repeat: -1, repeatRefresh: true }).to(object.material, {
+          emissiveIntensity: () => intensity * 8,
+          duration: () => Math.random() * 0.6,
+          delay: () => Math.random() * 0.1,
+        });
+      }
       screenLight = object;
     }
   });
-  let neckBone = character?.getObjectByName("spine005");
+
+  let neckBone =
+    character?.getObjectByName("spine.005") ||
+    character?.getObjectByName("spine005");
   if (window.innerWidth > 1024) {
     if (character) {
       tl1
@@ -85,28 +119,54 @@ export function setCharTimeline(
           { pointerEvents: "none", x: "-12%", delay: 2, duration: 5 },
           0
         )
-        .to(character.rotation, { y: 0.92, x: 0.12, delay: 3, duration: 3 }, 0)
-        .to(neckBone!.rotation, { x: 0.6, delay: 2, duration: 3 }, 0)
-        .to(monitor.material, { opacity: 1, duration: 0.8, delay: 3.2 }, 0)
-        .to(screenLight.material, { opacity: 1, duration: 0.8, delay: 4.5 }, 0)
-        .fromTo(
-          ".what-box-in",
-          { display: "none" },
-          { display: "flex", duration: 0.1, delay: 6 },
+        .to(
+          character.rotation,
+          { y: 0.92, x: 0.12, delay: 3, duration: 3 },
           0
-        )
-        .fromTo(
+        );
+
+      if (neckBone) {
+        tl2.to(neckBone.rotation, { x: 0.6, delay: 2, duration: 3 }, 0);
+      }
+      if (monitor?.material) {
+        if (Array.isArray(monitor.material)) {
+          monitor.material.forEach((mat: any) => {
+            tl2.to(mat, { opacity: 1, duration: 0.8, delay: 3.2 }, 0);
+          });
+        } else {
+          tl2.to(monitor.material, { opacity: 1, duration: 0.8, delay: 3.2 }, 0);
+        }
+      }
+      if (screenLight?.material) {
+        tl2.to(
+          screenLight.material,
+          { opacity: 1, duration: 0.8, delay: 4.5 },
+          0
+        );
+      }
+
+      tl2.fromTo(
+        ".what-box-in",
+        { display: "none" },
+        { display: "flex", duration: 0.1, delay: 6 },
+        0
+      );
+
+      if (monitor) {
+        tl2.fromTo(
           monitor.position,
           { y: -10, z: 2 },
           { y: 0, z: 0, delay: 1.5, duration: 3 },
           0
-        )
-        .fromTo(
-          ".character-rim",
-          { opacity: 1, scaleX: 1.4 },
-          { opacity: 0, scale: 0, y: "-70%", duration: 5, delay: 2 },
-          0.3
         );
+      }
+
+      tl2.fromTo(
+        ".character-rim",
+        { opacity: 1, scaleX: 1.4 },
+        { opacity: 0, scale: 0, y: "-70%", duration: 5, delay: 2 },
+        0.3
+      );
 
       tl3
         .fromTo(
