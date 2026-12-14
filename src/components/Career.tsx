@@ -38,26 +38,24 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>BTech Computer Science (AI)</h4>
-                <h5>GH Raisoni College Of Engg &amp; Mgmt Pune</h5>
+                <h4>Web Development Intern</h4>
+                <h5>EWB Edutech Pvt Ltd</h5>
               </div>
-              <h3>2028</h3>
+              <h3>2026</h3>
             </div>
-            <p>
-              Current CGPA: 8.40. Specializing in Artificial Intelligence, Front-End engineering, and Java development. Finalist in CodeVista 5.0 and active competitive programmer.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Developer &amp; Cloud Achiever</h4>
-                <h5>Google Cloud &amp; Community</h5>
-              </div>
-              <h3>NOW</h3>
+            <div className="career-desc-wrapper">
+              <p>
+                Completed a 1-month internship in Web Development (JavaScript) at EWB Edutech Pvt Ltd (EWB Courses), building and delivering an assigned real-world web project. Certificate ID: EWB/INT/2026/0320 (Issued 16 October 2026).
+              </p>
+              <a
+                href="/certificates/ewb-edutech-internship.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="career-appointment-link"
+              >
+                View Certificate <MdArrowOutward />
+              </a>
             </div>
-            <p>
-              Google Cloud Arcade Legend Tier (2×) &amp; Trooper Tier (1×). Statewide Top 10 Chatbot Finalist, 2nd Place Hackathon Winner, and Internshala Student Partner.
-            </p>
           </div>
         </div>
       </div>
